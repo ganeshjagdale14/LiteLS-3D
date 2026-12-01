@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "litels3d"
+version = "1.0.0"
+description = "LiteLS-3D: a lightweight localize-then-segment network for 3D glioma segmentation"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Ganesh Jagdale"}]
+dependencies = ["torch>=2.1", "numpy>=1.24", "scipy>=1.10", "nibabel>=5.0", "pyyaml>=6.0", "matplotlib>=3.7", "thop>=0.1.1"]
+
+[project.optional-dependencies]
+baselines = ["monai>=1.3", "nnunetv2>=2.5"]
+test = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["litels3d", "litels3d.models"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
