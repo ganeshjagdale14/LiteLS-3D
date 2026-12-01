@@ -1,0 +1,18 @@
+{
+  "name": "gpu_litels3d_single",
+  "device": "NVIDIA GeForce RTX 5090",
+  "params": 1128781,
+  "params_localizer": 77213,
+  "params_segmenter": 1051568,
+  "gmacs_segmenter_per_window": 64.344502656,
+  "gmacs_localizer_per_pass": 1.526366208,
+  "localizer_passes": 4,
+  "gmacs_per_case": 67.7,
+  "ms_per_case": 159.0100949862972,
+  "ms_std": 11.474130944709243,
+  "peak_mb": 1768.681640625,
+  "n_cases": 20,
+  "split": "val",
+  "threads": 32,
+  "gmacs_counter": "scripts/count_macs.py"
+}

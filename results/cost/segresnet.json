@@ -1,0 +1,18 @@
+{
+  "name": "gpu_segresnet_untrained",
+  "device": "NVIDIA GeForce RTX 5090",
+  "params": 4779457,
+  "params_localizer": 77213,
+  "params_segmenter": 4702244,
+  "gmacs_segmenter_per_window": 210.786582528,
+  "gmacs_localizer_per_pass": 1.526366208,
+  "localizer_passes": 4,
+  "gmacs_per_case": 216.5,
+  "ms_per_case": 167.89839998818934,
+  "ms_std": 7.574947948333094,
+  "peak_mb": 1122.3525390625,
+  "n_cases": 20,
+  "split": "val",
+  "threads": 32,
+  "gmacs_counter": "scripts/count_macs.py"
+}

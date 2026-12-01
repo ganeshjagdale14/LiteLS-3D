@@ -1,0 +1,18 @@
+{
+  "name": "gpu_dynunet_untrained",
+  "device": "NVIDIA GeForce RTX 5090",
+  "params": 16623521,
+  "params_localizer": 77213,
+  "params_segmenter": 16546308,
+  "gmacs_segmenter_per_window": 3043.214862336,
+  "gmacs_localizer_per_pass": 1.526366208,
+  "localizer_passes": 4,
+  "gmacs_per_case": 686.6,
+  "ms_per_case": 160.05268499720842,
+  "ms_std": 8.628740050466252,
+  "peak_mb": 1660.99072265625,
+  "n_cases": 20,
+  "split": "val",
+  "threads": 32,
+  "gmacs_counter": "scripts/count_macs.py"
+}

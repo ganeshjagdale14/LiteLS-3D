@@ -1,0 +1,59 @@
+{
+  "localizer_per_pass": {
+    "macs": 1.437761536,
+    "thop": 1.526366208
+  },
+  "localizer_passes": 4,
+  "models": {
+    "litels3d_1seed": {
+      "seg_per_window": 61.929961344,
+      "seg_thop": 64.344502656,
+      "per_case": 67.681007488,
+      "per_case_thop": 70.449967488
+    },
+    "litels3d_ens3": {
+      "seg_per_window": 61.929961344,
+      "seg_thop": 64.344502656,
+      "per_case": 191.54093017600002,
+      "per_case_thop": 199.1389728
+    },
+    "foldseg-b": {
+      "seg_per_window": 18.42865344,
+      "seg_thop": 18.973968768,
+      "per_case": 24.179699584,
+      "per_case_thop": 25.079433599999998
+    },
+    "segresnet": {
+      "seg_per_window": 210.786582528,
+      "seg_thop": 210.786582528,
+      "per_case": 216.53762867199998,
+      "per_case_thop": 216.89204736
+    },
+    "dynunet": {
+      "seg_per_window": 680.801366016,
+      "seg_thop": 3043.214862336,
+      "per_case": 686.55241216,
+      "per_case_thop": 3049.320327168
+    },
+    "swinunetr": {
+      "seg_per_window": 365.086531584,
+      "seg_thop": 395.945350752,
+      "per_case": 370.837577728,
+      "per_case_thop": 402.050815584
+    },
+    "nnunet": {
+      "patch": [
+        128,
+        128,
+        128
+      ],
+      "per_patch": 482.801614848,
+      "per_patch_thop": 3707.105705984,
+      "patches_per_case": 7.8,
+      "per_case_no_mirror": 3765.8525958143996,
+      "per_case_mirror8": 30126.820766515197,
+      "per_case_no_mirror_thop": 28915.4245066752,
+      "per_case_mirror8_thop": 231323.3960534016
+    }
+  }
+}

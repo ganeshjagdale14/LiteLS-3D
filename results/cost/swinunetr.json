@@ -1,0 +1,18 @@
+{
+  "name": "gpu_swinunetr_untrained",
+  "device": "NVIDIA GeForce RTX 5090",
+  "params": 15782859,
+  "params_localizer": 77213,
+  "params_segmenter": 15705646,
+  "gmacs_segmenter_per_window": 395.945350752,
+  "gmacs_localizer_per_pass": 1.526366208,
+  "localizer_passes": 4,
+  "gmacs_per_case": 370.8,
+  "ms_per_case": 231.33743500802666,
+  "ms_std": 10.975156281827525,
+  "peak_mb": 6203.03125,
+  "n_cases": 20,
+  "split": "val",
+  "threads": 32,
+  "gmacs_counter": "scripts/count_macs.py"
+}

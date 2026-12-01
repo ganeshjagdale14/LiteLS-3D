@@ -1,0 +1,19 @@
+{
+  "name": "nnunet",
+  "device": "NVIDIA GeForce RTX 5090",
+  "params": 31199796,
+  "patch": [
+    128,
+    128,
+    128
+  ],
+  "gmacs_per_patch": 3707.105705984,
+  "patches_per_case": 7.8,
+  "mirror_passes": 8,
+  "gmacs_per_case": 30126.8,
+  "ms_per_case": 1552.1062900079414,
+  "ms_std": 121.54863398274445,
+  "peak_mb": 1499.26171875,
+  "n_cases": 20,
+  "gmacs_counter": "scripts/count_macs.py"
+}
