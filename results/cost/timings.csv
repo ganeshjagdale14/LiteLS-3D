@@ -1,0 +1,47 @@
+machine,run,model,cases,time_ms,time_sd_ms,peak_gpu_mb,peak_ram_mb
+RTX 5090,1,litels3d,20,123.2,3.8,1784,
+RTX 5090,1,litels3d_ensemble,20,168.6,4.1,1887,
+RTX 5090,1,hdcnet,20,113.6,3.3,857,
+RTX 5090,1,dmfnet,20,119.8,4.7,1023,
+RTX 5090,1,segresnet,20,137.1,4.0,1138,
+RTX 5090,1,dynunet,20,120.8,3.8,1677,
+RTX 5090,1,swinunetr,20,195.7,2.9,6219,
+RTX 5090,1,wholevolume,20,486.1,1.5,1899,
+RTX 5090,1,nnunet_nomirror,20,446.5,14.4,1364,
+RTX 5090,1,nnunet,20,1329.9,113.0,1408,
+RTX 5090,2,litels3d,20,122.3,2.8,1821,
+RTX 5090,2,litels3d_ensemble,20,167.1,2.2,1924,
+RTX 5090,2,hdcnet,20,113.8,4.5,894,
+RTX 5090,2,dmfnet,20,121.7,3.9,1059,
+RTX 5090,2,segresnet,20,135.2,3.4,1174,
+RTX 5090,2,dynunet,20,121.4,4.3,1715,
+RTX 5090,2,swinunetr,20,195.5,1.5,6222,
+RTX 5090,2,wholevolume,20,497.6,9.2,1903,
+RTX 5090,2,nnunet_nomirror,20,446.2,13.1,1364,
+RTX 5090,2,nnunet,20,1330.4,113.9,1408,
+T1000 8 GB,1,litels3d,20,580.4,6.0,1772,
+T1000 8 GB,1,litels3d_ensemble,20,1388.5,10.1,1876,
+T1000 8 GB,1,hdcnet,20,338.8,2.2,845,
+T1000 8 GB,1,dmfnet,20,475.5,7.1,1011,
+T1000 8 GB,1,segresnet,20,1079.3,1.4,1126,
+T1000 8 GB,1,dynunet,20,2633.0,17.7,1666,
+T1000 8 GB,1,swinunetr,20,4606.0,25.8,6208,
+T1000 8 GB,1,wholevolume,20,7647.9,35.1,1899,
+T1000 8 GB,1,nnunet_nomirror,20,14055.6,1516.0,1363,
+T1000 8 GB,1,nnunet,20,109150.0,12147.9,1408,
+CPU 20 threads,1,litels3d,5,4512.6,204.0,,4909
+CPU 20 threads,1,litels3d_ensemble,5,10360.5,152.2,,4979
+CPU 20 threads,1,hdcnet,5,2014.6,86.3,,5160
+CPU 20 threads,1,dmfnet,5,2491.0,74.4,,5208
+CPU 20 threads,1,segresnet,5,2779.5,46.1,,5222
+CPU 20 threads,1,dynunet,5,5113.3,48.3,,5262
+CPU 20 threads,1,swinunetr,5,11360.5,1089.1,,9317
+CPU 20 threads,1,wholevolume,5,68633.5,3134.0,,5523
+CPU 4 threads,1,litels3d,5,7319.7,316.7,,4905
+CPU 4 threads,1,litels3d_ensemble,5,17493.4,206.6,,5022
+CPU 4 threads,1,hdcnet,5,2750.3,145.6,,5135
+CPU 4 threads,1,dmfnet,5,4046.6,126.3,,5144
+CPU 4 threads,1,segresnet,5,4353.4,132.0,,5138
+CPU 4 threads,1,dynunet,5,9314.9,436.2,,5160
+CPU 4 threads,1,swinunetr,5,15227.7,452.8,,9703
+CPU 4 threads,1,wholevolume,5,95712.9,1388.4,,5485

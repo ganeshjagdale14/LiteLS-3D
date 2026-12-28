@@ -1,0 +1,11 @@
+model,params,segmentation_gmacs_per_pass,segmentation_passes,localizer_gmacs_per_pass,localizer_passes,gmacs_per_case,thop_segmentation_gmacs_per_pass
+litels3d,1128781,61.93,1,1.438,4,67.7,64.345
+litels3d_ensemble,3231917,61.93,3,1.438,4,191.5,64.345
+segresnet,4779457,210.787,1,1.438,4,216.5,210.787
+dynunet,16623521,680.801,1,1.438,4,686.6,3043.215
+swinunetr,15782859,365.087,1,1.438,4,370.8,395.945
+hdcnet,374521,26.024,1,1.438,4,31.8,36.896
+dmfnet,3953103,37.536,1,1.438,4,43.3,39.165
+wholevolume,1051568,61.93,18,,0,1114.7,64.345
+nnunet,31199796,482.735,62.4,,0,30126.8,3707.039
+nnunet_nomirror,31199796,482.735,7.8,,0,3765.9,3707.039

@@ -1,0 +1,7 @@
+network,epochs,hours
+localization network,200,0.6
+LiteLS-3D segmentation network (each run),100,18.3 to 19.0
+SegResNet,100,19.7
+DynUNet,100,18.6
+SwinUNETR,100,24.5
+nnU-Net v2,1000,7.2
